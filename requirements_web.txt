@@ -1,5 +1,5 @@
 Flask==2.3.3
-PyQt5==5.15.9
+gunicorn==21.2.0
 ast==3.8.0
 colorama==0.4.6
 psutil==5.9.5
