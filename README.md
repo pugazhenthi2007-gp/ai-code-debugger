@@ -2,34 +2,34 @@
 
 A comprehensive AI-powered tool designed specifically for engineering students in India to debug, understand, and improve their programming skills.
 
-## 🎯 Target Audience
+##  Target Audience
 
 - **Engineering Students** across all branches (CSE, IT, ECE, EEE, Mechanical, Civil, etc.)
 - **University Students** from Anna University, VTU, JNTU, Mumbai University, and other major Indian universities
 - **Programming Beginners** who want to understand code concepts deeply
 - **Exam Preparation** for practical and theory exams
 
-## ✨ Features
+##  Features
 
-### 🔍 Code Analysis
+###  Code Analysis
 - **Syntax Checking**: Real-time syntax error detection
 - **Pattern Analysis**: Identifies common coding mistakes and bad practices
 - **Quality Scoring**: Provides a quality score (0-100) for your code
 - **Multi-language Support**: Python, C++, Java, JavaScript, and C
 
-### 📚 Code Explanation
+###  Code Explanation
 - **Line-by-line Explanation**: Understand what each line of code does
 - **Concept Identification**: Identifies programming concepts used in your code
 - **Best Practices**: Suggests improvements based on industry standards
 - **Learning Resources**: Provides curated learning materials
 
-### 🎓 Educational Features
+###  Educational Features
 - **Indian Context**: Tailored for Indian engineering curriculum
 - **University-specific Resources**: Links to NPTEL, university-specific materials
 - **Exam Preparation Tips**: Special focus on practical exams and viva questions
 - **Career Guidance**: Resources for placements and skill development
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Python 3.7 or higher
@@ -56,7 +56,7 @@ python main.py
 ### First Time Setup
 The application will automatically create a `config.json` file with default settings on first run.
 
-## 📖 How to Use
+##  How to Use
 
 ### 1. Input Your Code
 - **Type directly** in the code editor
@@ -74,7 +74,7 @@ The application will automatically create a `config.json` file with default sett
 - **Improvement Suggestions**: Learn best practices
 - **Learning Resources**: Get relevant study materials
 
-## 🏗️ Project Structure
+##  Project Structure
 
 ```
 ai_code_debugger/
@@ -100,7 +100,7 @@ ai_code_debugger/
 └── docs/                  # Documentation
 ```
 
-## 🎨 Features in Detail
+##  Features in Detail
 
 ### Code Analysis Features
 - **Syntax Validation**: Checks for syntax errors in real-time
@@ -121,7 +121,7 @@ ai_code_debugger/
 - **Practice Platforms**: CodeChef, HackerRank, LeetCode
 - **University Materials**: Specific to Indian universities
 
-## 🎯 Use Cases
+##  Use Cases
 
 ### For Students
 - **Lab Programs**: Debug and understand lab assignments
@@ -139,7 +139,7 @@ ai_code_debugger/
 - **Learning**: Understand new concepts
 - **Career Prep**: Prepare for technical interviews
 
-## 🔧 Customization
+##  Customization
 
 ### Configuration
 Edit `config.json` to customize:
@@ -153,7 +153,7 @@ Edit `config.json` to customize:
 2. Add patterns in `code_analyzer.py`
 3. Add resources in `explanation_engine.py`
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 ### Common Issues
 
@@ -177,7 +177,7 @@ A: Currently supports Python, C++, Java, JavaScript, and C
 - Email: support@example.com
 - Join our [Discord Community](https://discord.gg/your-server)
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) for details.
 
@@ -188,24 +188,24 @@ We welcome contributions! Please see our [Contributing Guide](CONTRIBUTING.md) f
 4. Add tests if applicable
 5. Submit a pull request
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - **NPTEL** for providing quality educational content
 - **GeeksforGeeks** for programming tutorials
 - **Indian Engineering Community** for feedback and suggestions
 - **Open Source Contributors** who made this project possible
 
-## 📞 Contact
+##  Contact
 
 - **Email**: support@example.com
 - **Website**: https://your-website.com
 - **GitHub**: https://github.com/your-repo/ai-code-debugger
 
-## 🗺️ Roadmap
+##  Roadmap
 
 ### Version 1.1 (Planned)
 - [ ] More programming languages (Rust, Go, Kotlin)
@@ -227,7 +227,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-**Made with ❤️ for Indian Engineering Students**
+**Made with  for Indian Engineering Students**
 
 If you find this tool helpful, please give us a ⭐ on GitHub!
 
